@@ -1,0 +1,101 @@
+/* 기본 설정 */
+body {
+    font-family: "Pretendard", sans-serif;
+    margin: 40px;
+    color: #333;
+    background: #f6f7fb;
+}
+
+h1, h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* 테이블 */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 14px;
+    font-size: 16px;
+}
+
+th {
+    background: #4f7df2;
+    color: white;
+    font-weight: 600;
+}
+
+/* 입력 폼 */
+label {
+    display: block;
+    font-weight: 600;
+    font-size: 17px;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    width: 350px;
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+}
+
+textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+/* 버튼 */
+button,
+input[type="submit"],
+a.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #4f7df2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+button:hover,
+input[type="submit"]:hover,
+a.button:hover {
+    background: #3d68d7;
+}
+
+/* 링크 */
+a {
+    color: #4f7df2;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* 카드 박스 (view.jsp, ok.jsp 등) */
+.box {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    max-width: 600px;
+}
